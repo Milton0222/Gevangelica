@@ -27,7 +27,7 @@
         </nav>
         <div class="nav-actions">
             @if(Auth::user())
-              <a href="{{route('dashboard')}}" class="btn btn-login">{{Auth::user()->name}}</a>
+              <a href="{{route('dashboard')}}" class="btn btn-login">{{Auth::user()->name[0]}}</a>
             @else
             <button class="btn btn-login" onclick="return window.location.href=`{{ route('login') }}`"><i class="fas fa-sign-in-alt"></i>Entrar</button>
             @endif
@@ -139,7 +139,7 @@
                 </div>
                 <div class="info-item">
                     <i class="fas fa-phone-alt"></i>
-                    <p>+244 923 000 000 / +244 912 000 000</p>
+                    <p> +244 929 782 9130 / +244 923 977 526-</p>
                 </div>
                 <div class="info-item">
                     <i class="fas fa-envelope"></i>
