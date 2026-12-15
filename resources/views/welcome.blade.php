@@ -16,12 +16,12 @@
        <!--  @include('sweetalert::alert')--> 
           <header class="navbar">
         <div class="nav-logo">
-            <i class="fas fa-church"></i> <span>EcclesiaDigital</span>
+            <img src="/assets/arquivos/logo.png" alt="" class="logo1"> <span>EcclesiaDigital</span>
         </div>
         <nav class="nav-menu">
             <a href="#inicio">Início</a>
             <a href="#modulos">Módulos</a>
-            <a href="#institucional">Sobre Nós</a>
+            <a href="#institucional">Sobre</a>
             <a href="#eventos">Eventos</a>
             <a href="#localizacao">Contacto</a>
         </nav>
@@ -29,7 +29,7 @@
             @if(Auth::user())
               <a href="{{route('dashboard')}}" class="btn btn-login">{{Auth::user()->name}}</a>
             @else
-            <button class="btn btn-login" onclick="return window.location.href=`{{ route('login') }}`"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+            <button class="btn btn-login" onclick="return window.location.href=`{{ route('login') }}`"><i class="fas fa-sign-in-alt"></i>Entrar</button>
             @endif
         </div>
         <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>

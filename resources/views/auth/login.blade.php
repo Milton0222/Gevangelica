@@ -3,7 +3,7 @@
         <div class="login-shell">
             <section class="login-intro" aria-labelledby="login-intro-title">
                 <a class="login-brand" href="{{ url('/') }}">
-                    <i class="fas fa-church" aria-hidden="true"></i>
+                   <img src="/assets/arquivos/logo.png" alt="" class="logo">
                     <span>EcclesiaDigital</span>
                 </a>
 
