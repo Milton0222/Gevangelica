@@ -77,12 +77,12 @@
             <div class="about-card">
                 <div class="about-icon"><i class="fas fa-bullseye"></i></div>
                 <h3>Nossa Missão</h3>
-                <p>Oferecer soluções tecnológicas de excelência que otimizem os processos administrativos e pastorais das igrejas, permitindo que a liderança foque no crescimento espiritual da comunidade.</p>
+                <p>Fazer discípulo para Jesus, proclamar o evangelho eterno..</p>
             </div>
             <div class="about-card">
                 <div class="about-icon"><i class="fas fa-eye"></i></div>
                 <h3>Nossa Visão</h3>
-                <p>Ser a plataforma de referência em gestão eclesial em Angola, reconhecida pela robustez, simplicidade de uso e suporte contínuo à modernização das comunidades cristãs.</p>
+                <p>Uma igreja unida pronta para a volta de Cristo, a pegação das 3 mensagem angélicas, apocalipse 14,6</p>
             </div>
         </div>
     </section>
