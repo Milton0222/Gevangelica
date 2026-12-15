@@ -44,6 +44,7 @@ class EventoController extends Controller
      */
     public function store(Request $request)
     {
+        //dd($request->all());
         $validated = $request->validate([
             'nome' => 'required|string|max:255',
             'tipo' => 'required|string|max:100',
@@ -90,18 +91,20 @@ class EventoController extends Controller
      */
     public function update(Request $request, eventos $evento)
     {
-        // dd($request->all());
+        
         $validated = $request->validate([
             'nome' => 'required|string|max:255',
             'tipo' => 'required|string|max:100',
             'data' => 'required|date',
             'local' => 'required|string|max:255',
-            'hora' => 'required|date_format:H:i',
+            'hora' => 'required|date_format:H:i:s',
             'estado' => 'required|in:Pendente,Realizado,Cancelado',
             'finalidade' => 'nullable|string|max:500',
             'tema' => 'nullable|string|max:255',
             'depa_id' => 'required|integer'
         ]);
+
+        //dd($request->all());
 
         if ($evento->update($validated)) {
             alert($validated['nome'], 'Evento atualizado com sucesso!', 'success');

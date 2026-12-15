@@ -111,10 +111,9 @@
                         <td>{{$evento->data}}</td>
                         <td>
                             @php 
-                              setlocale(LC_TIME,'pt_BR','pt_BR.utf-8','portuguese');
-                                    $data=new datetime($evento->data);
-                                    $dia= strftime('%A',$data->getTimestamp()); 
-                                   
+                                    $dia = \Carbon\Carbon::parse($evento->data)
+                                        ->locale('pt_BR')
+                                        ->translatedFormat('l');
                             @endphp
                             {{$dia}}
 

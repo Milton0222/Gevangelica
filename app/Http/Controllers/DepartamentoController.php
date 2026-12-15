@@ -92,6 +92,7 @@ class DepartamentoController extends Controller
      */
     public function update(Request $request, departamentos $departamento)
     {
+      
         $validated = $request->validate([
             'nome' => 'required|string|max:255|unique:departamentos,nome,' . $departamento->id,
             'lider_id' => 'required|exists:membros,id',
